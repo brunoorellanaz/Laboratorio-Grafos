@@ -38,11 +38,10 @@ void addNode(Graph* g, const char* label) {
     MapPair *pair = map_search(aux, (void *)label);
     if (pair != NULL) return;
 
-    MapPair *new_pair = (MapPair *)malloc(sizeof(MapPair));
     char copia_label[50];
-    strcmp(copia_label, (void *)label);
+    strcmp(label, copia_label);
     List *new_list = list_create();
-    map_insert(g , copia_label, new_list);
+    map_insert(aux , copia_label, new_list);
     
 
 }

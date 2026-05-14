@@ -189,3 +189,14 @@ graph.c:41:14: error: unused variable ‘new_pair’ [-Werror=unused-variable]
       |              ^~~~~~~~
 cc1: all warnings being treated as errors
 f909f6c
+Thu May 14 08:39:32 PM UTC 2026: 
+ graph.c | 5 ++---
+ 1 file changed, 2 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘addNode’:
+graph.c:42:5: error: statement with no effect [-Werror=unused-value]
+   42 |     strcmp(label, copia_label);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+cc1: all warnings being treated as errors
+e14c97c
