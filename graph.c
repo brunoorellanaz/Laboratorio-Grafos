@@ -40,7 +40,7 @@ void addNode(Graph* g, const char* label) {
 
     MapPair *new_pair = (MapPair *)malloc(sizeof(MapPair));
     char copia_label[50];
-    strcmp(new_pair -> key, copia_label);
+    strcmp(copia_label, label);
     List *new_list = list_create();
     map_insert(g , copia_label, new_list);
     
