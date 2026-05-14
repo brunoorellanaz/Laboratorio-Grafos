@@ -38,11 +38,8 @@ void addNode(Graph* g, const char* label) {
     MapPair *pair = map_search(aux, (void *)label);
     
     if (pair != NULL) return;
-
-    printf("ola, pase el return\n");
-    char copia_label[50] = strdup(label);
     List *new_list = list_create();
-    map_insert(aux , copia_label , new_list);
+    map_insert(aux , strdup(label) , new_list);
     
     
 
