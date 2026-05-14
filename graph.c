@@ -36,12 +36,13 @@ void addNode(Graph* g, const char* label) {
     if (!g || !label) return;
     Map *aux = g -> adjacencyMap ;
     MapPair *pair = map_search(aux, (void *)label);
-    printf("aqui sigo");
+    
     if (pair != NULL) return;
 
-    printf("ola, pase el return");
+    printf("ola, pase el return\n");
     char copia_label[50];
     strcpy(copia_label, (void *)label);
+    printf("Copie el label\n");
     List *new_list = list_create();
     map_insert(aux , copia_label, new_list);
     
