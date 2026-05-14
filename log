@@ -32,3 +32,25 @@ graph.c:61:16: error: incompatible types when assigning to type ‘Edge’ from 
    61 |         dato = list_next(lista);
       |                ^~~~~~~~~
 c7c4aac
+Thu May 14 08:17:34 PM UTC 2026: 
+ graph.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getWeight’:
+graph.c:56:17: error: invalid initializer
+   56 |     Edge dato = (Edge *)list_first(lista);
+      |                 ^
+graph.c:57:16: error: invalid operands to binary != (have ‘Edge’ and ‘void *’)
+   57 |     while(dato != NULL){
+      |                ^~
+graph.c:58:24: error: invalid type argument of ‘->’ (have ‘Edge’)
+   58 |         if(strcmp(dato -> target, label2) != 0){
+      |                        ^~
+graph.c:59:25: error: invalid type argument of ‘->’ (have ‘Edge’)
+   59 |             return dato -> weight;
+      |                         ^~
+graph.c:61:16: error: incompatible types when assigning to type ‘Edge’ from type ‘void *’
+   61 |         dato = list_next(lista);
+      |                ^~~~~~~~~
+158839b
