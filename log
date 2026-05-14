@@ -294,3 +294,14 @@ Thu May 14 08:51:33 PM UTC 2026:
  1 file changed, 1 insertion(+), 4 deletions(-)
  tests:  0|0
 e4a92c0
+Thu May 14 09:00:08 PM UTC 2026: 
+ graph.c | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘addEdge’:
+graph.c:55:12: error: ‘target’ undeclared (first use in this function)
+   55 |     strcpy(target, strdup(dest));
+      |            ^~~~~~
+graph.c:55:12: note: each undeclared identifier is reported only once for each function it appears in
+4203775
