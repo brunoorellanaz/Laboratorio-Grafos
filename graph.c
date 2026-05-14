@@ -52,7 +52,7 @@ void addEdge(Graph* g, const char* src, const char* dest, int weight) {
 
     Edge *new_edge = (Edge *)malloc(sizeof(Edge));
     new_edge -> weight = weight;
-    strcpy(new_edge -> target, strdup(dest));
+    strcpy(new_edge -> target, dest);
 
     List *list= pair -> value;
 
