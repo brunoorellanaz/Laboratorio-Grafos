@@ -40,7 +40,7 @@ void addNode(Graph* g, const char* label) {
     if (pair != NULL) return;
 
     printf("ola, pase el return\n");
-    char copia_label = strdup(label);
+    char copia_label[50] = strdup(label);
     List *new_list = list_create();
     map_insert(aux , copia_label , new_list);
     
