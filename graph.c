@@ -55,7 +55,7 @@ int getWeight(Graph* g, const char* label1, const char* label2) {
     List* lista = pair -> value;
     Edge *dato = list_first(lista);
     while(dato != NULL){
-        if(strcmp(dato -> target, (void *) label2) != 0){
+        if(strcmp(dato -> target, (void *) label2) == 0){
             return dato -> weight;
         }
         dato = list_next(lista);
