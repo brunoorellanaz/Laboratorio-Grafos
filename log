@@ -166,3 +166,26 @@ graph.c:41:14: error: unused variable ‘new_pair’ [-Werror=unused-variable]
       |              ^~~~~~~~
 cc1: all warnings being treated as errors
 1d7f432
+Thu May 14 08:37:38 PM UTC 2026: 
+ graph.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘addNode’:
+graph.c:43:5: error: statement with no effect [-Werror=unused-value]
+   43 |     strcmp(copia_label, (void *)label);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+graph.c:45:16: error: passing argument 1 of ‘map_insert’ from incompatible pointer type [-Wincompatible-pointer-types]
+   45 |     map_insert(g , copia_label, new_list);
+      |                ^
+      |                |
+      |                Graph *
+In file included from graph.c:8:
+map.h:18:22: note: expected ‘Map *’ but argument is of type ‘Graph *’
+   18 | void map_insert(Map *map, void *key, void *value);
+      |                 ~~~~~^~~
+graph.c:41:14: error: unused variable ‘new_pair’ [-Werror=unused-variable]
+   41 |     MapPair *new_pair = (MapPair *)malloc(sizeof(MapPair));
+      |              ^~~~~~~~
+cc1: all warnings being treated as errors
+f909f6c
