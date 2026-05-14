@@ -27,7 +27,9 @@ int is_equal_string(void *key1, void *key2) {
  * ========================================= */
 
 Graph* createGraph() {
-    return NULL;
+    Graph * new_g = (Graph*)malloc(sizeof(Graph));
+    new_g -> adjacencyMap = map_create(is_equal_string);
+    return new_g;
 }
 
 void addNode(Graph* g, const char* label) {
