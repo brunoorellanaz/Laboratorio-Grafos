@@ -40,11 +40,10 @@ void addNode(Graph* g, const char* label) {
     if (pair != NULL) return;
 
     printf("ola, pase el return\n");
-    char copia_label[50];
-    strcpy(copia_label, (void *)label);
-    printf("Copie el label\n");
+    char copia_label = strdup(label);
     List *new_list = list_create();
-    map_insert(aux , copia_label, new_list);
+    map_insert(aux , copia_label , new_list);
+    
     
 
 }
