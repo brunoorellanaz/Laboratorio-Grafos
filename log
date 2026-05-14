@@ -74,3 +74,9 @@ graph.c:61:16: error: incompatible types when assigning to type ‘Edge’ from 
    61 |         dato = list_next(lista);
       |                ^~~~~~~~~
 4e92c45
+Thu May 14 08:17:55 PM UTC 2026: 
+ graph.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|6
+========================================
+7c084f3
