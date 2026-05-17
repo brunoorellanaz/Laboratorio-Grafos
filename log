@@ -394,3 +394,20 @@ Sun May 17 04:28:23 PM UTC 2026:
  tests:  12|0
 ========================================
 5e7b63a
+Sun May 17 09:59:26 PM UTC 2026: 
+ graph.c | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getAdjacentLabels’:
+graph.c:100:57: error: expected ‘)’ before ‘;’ token
+  100 |             list_pushBack(new_list, strdup(aux-> target);
+      |                          ~                              ^
+      |                                                         )
+graph.c:101:44: error: expected ‘;’ before ‘}’ token
+  101 |             aux = list_next(pair -> value);
+      |                                            ^
+      |                                            ;
+  102 |         }
+      |         ~                                   
+3a42090
