@@ -30,7 +30,7 @@ Graph* createGraph() {
     Graph * new_g = (Graph*)malloc(sizeof(Graph));
     new_g -> adjacencyMap = map_create(is_equal_string);
     return new_g;
-
+}
 void addNode(Graph* g, const char* label) {
     if (!g || !label) return;
     Map *aux = g -> adjacencyMap ;
