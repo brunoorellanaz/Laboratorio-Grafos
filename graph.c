@@ -97,7 +97,7 @@ List* getAdjacentLabels(Graph* g, const char* label) {
         Edge *aux = list_first(pair -> value);
         List * new_list = list_create();
         while (aux != NULL){
-            list_pushBack(new_list, strdup(aux-> target);
+            list_pushBack(new_list, strdup(aux-> target));
             aux = list_next(pair -> value);
         }
         return new_list;
